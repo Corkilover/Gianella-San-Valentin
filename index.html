@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para ti ❤️</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- AUDIO -->
+  <audio id="musica" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+    Tu navegador no soporta audio.
+  </audio>
+
+  <div class="contenedor">
+
+    <!-- LADO IZQUIERDO -->
+    <div class="lado laterales">
+      <img src="corazon.png" class="decoracion">
+      <img src="corazon.png" class="decoracion">
+    </div>
+
+    <!-- CARTA -->
+    <div class="card">
+
+      <img src="corazon.png" class="imagen">
+
+      <p class="nota">Dale play cuando estés lista 💛</p>
+
+      <button class="btn-musica" onclick="toggleMusica()">
+        🎵 Reproducir música
+      </button>
+
+      <h1>Para ti, en este San Valentín</h1>
+
+      <p>Hoy no puedo abrazarte ni verte, pero sí puedo escribirte con calma todo lo que siento por ti.</p>
+
+      <p>Desde que llegaste a mi vida, entendí que el amor también puede ser simple, bonito y real.</p>
+
+      <p>Admiro tu forma de ser, tu fortaleza y la manera en la que iluminas mis días incluso a la distancia.</p>
+
+      <p>Aunque ahora estemos pasando un momento distinto, quiero que sepas que mis sentimientos siguen en el mismo lugar.</p>
+
+      <p>No escribo esto para presionarte ni exigirte nada, solo para decirte que aquí estoy, con cariño y respeto.</p>
+
+      <p class="firma">
+        Feliz San Valentín 💗<br>
+        Con amor,<br>
+        <strong> Mariano </strong>
+      </p>
+
+    </div>
+
+    <!-- LADO DERECHO -->
+    <div class="lado laterales">
+      <img src="corazon.png" class="decoracion">
+      <img src="corazon.png" class="decoracion">
+    </div>
+
+  </div>
+
+  <!-- SCRIPT -->
+  <script>
+    const musica = document.getElementById("musica");
+    const boton = document.querySelector(".btn-musica");
+
+    function toggleMusica() {
+      if (musica.paused) {
+        musica.play();
+        boton.textContent = "⏸ Pausar música";
+      } else {
+        musica.pause();
+        boton.textContent = "🎵 Reproducir música";
+      }
+    }
+  </script>
+
+</body>
+</html>

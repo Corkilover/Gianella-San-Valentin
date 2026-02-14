@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: linear-gradient(135deg, #f8cdda, #fbd3e9);
+}
+
+/* CONTENEDOR GENERAL */
+.contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* LADOS */
+.lado {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.decoracion {
+  width: 100px;
+  opacity: 0.85;
+  animation: flotar 3s ease-in-out infinite;
+}
+
+/* CARTA */
+.card {
+  background: white;
+  padding: 30px 25px;
+  max-width: 600px;
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+  text-align: center;
+  animation: aparecer 1.2s ease;
+}
+
+/* TEXTO */
+h1 {
+  color: #c9184a;
+  font-size: 1.8em;
+}
+
+p {
+  font-size: 1em;
+  line-height: 1.7;
+  color: #333;
+}
+
+.firma {
+  margin-top: 25px;
+  font-style: italic;
+}
+
+/* IMAGEN PRINCIPAL */
+.imagen {
+  width: 140px;
+  margin-bottom: 10px;
+  border-radius: 20px;
+  animation: flotar 3s ease-in-out infinite;
+}
+
+.nota {
+  font-size: 0.85em;
+  color: #888;
+  margin-bottom: 8px;
+}
+
+/* BOTÓN MÚSICA */
+.btn-musica {
+  background: #c9184a;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 0.95em;
+  margin-bottom: 18px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn-musica:hover {
+  background: #a4133c;
+  transform: scale(1.05);
+}
+
+/* ANIMACIONES */
+@keyframes flotar {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 📱 RESPONSIVE */
+@media (max-width: 768px) {
+
+  .contenedor {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* OCULTAR IMÁGENES LATERALES */
+  .laterales {
+    display: none;
+  }
+
+  .card {
+    padding: 25px 20px;
+    border-radius: 18px;
+  }
+
+  h1 {
+    font-size: 1.5em;
+  }
+
+  p {
+    font-size: 0.95em;
+  }
+
+  .imagen {
+    width: 120px;
+  }
+}
